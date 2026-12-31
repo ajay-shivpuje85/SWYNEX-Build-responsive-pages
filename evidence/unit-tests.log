@@ -1,0 +1,10 @@
+test_build_preserves_all_rows_and_verifies_reference (test_build.BuildDataTests.test_build_preserves_all_rows_and_verifies_reference) ... ok
+test_invalid_fixtures_are_rejected_with_actionable_errors (test_build.BuildDataTests.test_invalid_fixtures_are_rejected_with_actionable_errors) ... ok
+test_missing_mock_and_mismatched_mock_are_rejected (test_build.BuildDataTests.test_missing_mock_and_mismatched_mock_are_rejected) ... ok
+test_synthetic_display_catalogue_covers_every_source_id (test_build.BuildDataTests.test_synthetic_display_catalogue_covers_every_source_id) ... ok
+test_zero_duration_named_fixture_is_explicitly_rejected (test_build.BuildDataTests.test_zero_duration_named_fixture_is_explicitly_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.393s
+
+OK

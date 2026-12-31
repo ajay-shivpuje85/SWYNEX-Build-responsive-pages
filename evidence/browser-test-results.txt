@@ -1,0 +1,69 @@
+Slotwise local browser checks
+Environment: local server at http://127.0.0.1:8765/; integrated Playwright browser
+
+T01 service listing and detail
+Expected: 24 services; SERVICE-0001 is Sample A, 84 minutes, price 306, available 11:00.
+Observed: 24 cards. Detail values were Sample A / SERVICE-0001 / 84 minutes / 306 / 11:00.
+Observed summary values were Sample A / SERVICE-0001 / 84 minutes / 306 / 11:00.
+Result: PASS
+
+Search and time filter
+Expected: search by name and ID; time filter; no-results state; clear controls work.
+Observed: search "Sample A" returned 6; search "SERVICE-0001" returned 1; time 09:00 returned 4; unmatched search showed the empty state.
+Result: PASS
+
+T02 blank slot
+Expected: accessible error, no navigation to summary, only the supplied slot selectable.
+Observed: error visible; aria-invalid=true; URL remained on service.html; selector values were blank and 11:00. Selecting 11:00 reached the summary.
+Result: PASS
+
+Confirmation validation
+Expected: valid selection shows a summary; unavailable slot is rejected.
+Observed: supplied slot summary rendered; direct confirmation URL with SERVICE-0001 and 15:30 displayed the unavailable-selection error.
+Result: PASS
+
+Keyboard and responsive layout
+Expected: skip link is keyboard reachable and focused visibly; no horizontal overflow at 360, 768 and 1440 CSS pixels.
+Observed: fresh page Tab focused the skip link with a solid focus outline; Enter activated its #main link. Home, detail and confirmation document scroll widths did not exceed the viewport at 360, 768 or 1440 pixels.
+Result: PASS
+
+Observed document scroll widths by viewport:
+360px: home 345px, detail 345px, confirmation 345px.
+768px: home 753px, detail 768px, confirmation 768px.
+1440px: home 1425px, detail 1440px, confirmation 1440px.
+The reduced values at 360px and on the home page are below the viewport width; no horizontal overflow was observed.
+
+Representative text contrast checks (foreground/background, WCAG contrast ratio):
+Body text #172d35 on ivory #f8f6ef: 13.27:1.
+Secondary text #485b5d on section #f0efe7: 6.21:1.
+Placeholder #5d6d68 on white #ffffff: 5.45:1.
+Slot hint #5d6d68 on booking panel #edeee5: 4.66:1.
+White button text on teal #0c6b63: 6.37:1.
+
+Slotwise display catalogue upgrade checks
+Environment: local server at http://127.0.0.1:8765/; integrated Playwright browser
+
+Display names and source data
+Expected: all 24 supplied display names map by service ID, original source names remain visible, and each card has an original SVG icon and Book now link.
+Observed: 24 cards in the supplied order, 24 distinct SVG path icons and 24 Book now links. Each card retained its source name. SERVICE-0001 detail and confirmation consistently showed Haircut & Styling and source name Sample A.
+Result: PASS
+
+Search and category
+Expected: search by synthetic display name and filter by category while preserving time filtering.
+Observed: "Bike Servicing" returned one card with display and source names. Tech & Devices returned 4 cards. Combining with 11:00 returned Laptop Repair and Mobile Repair (2 cards).
+Result: PASS
+
+Booking flow
+Expected: existing slot validation and supplied service facts continue to work.
+Observed: SERVICE-0001 showed ID, 84 minutes, price 306 and 11:00. Blank submission displayed the accessible error and stayed on service.html. Selecting 11:00 displayed the expected summary and original source name.
+Result: PASS
+
+Responsive layout
+Expected: no horizontal overflow on home, detail and confirmation pages at 360, 768 and 1440 CSS pixels.
+Observed: document scroll width stayed within the viewport for all 9 page/viewport combinations.
+Result: PASS
+
+Keyboard access
+Expected: skip link and subsequent navigation links are reachable in order with visible focus.
+Observed: at 360 CSS pixels, Tab focused "Skip to main content" with a visible solid focus outline, then "Slotwise home".
+Result: PASS

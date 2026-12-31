@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ef">
+  <title>Slotwise — find a time that fits</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="browse">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Slotwise home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" rx="12" fill="currentColor"/><path d="M12 20.5 17.5 26 29 14" fill="none" stroke="#f8f6ef" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></svg>
+      </span>
+      <span>slotwise</span>
+    </a>
+    <div class="header-end">
+      <span class="demo-label"><span class="demo-dot"></span>Synthetic demo</span>
+      <a class="header-link" href="#services">Explore services <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span>Thoughtful help, all in one place</p>
+        <h1 id="hero-title">Make room for<br><span>the good stuff.</span></h1>
+        <p class="hero-description">From home repairs to a little self-care, find the right kind of help for your day. Explore clear options, honest details and a time that fits.</p>
+        <a class="button button-dark" href="#services">Explore 24 services <span aria-hidden="true">↓</span></a>
+        <p class="hero-note"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 2.5 17 5v4.6c0 4.2-2.8 6.7-7 8.4-4.2-1.7-7-4.2-7-8.4V5l7-2.5Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m7 9.8 2 2 4-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>Just a demo. No real bookings, payments or personal details.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun-disc"></div>
+        <div class="art-card art-card-back"><span>helpful by</span><strong>design.</strong><i></i></div>
+        <div class="art-card art-card-front">
+          <div class="art-card-top"><span class="art-tag">A GOOD FIT</span><svg viewBox="0 0 24 24"><path d="M7 3v3m10-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13H4V6a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/><path d="m9 14 2 2 4-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg></div>
+          <p>Good help.<br>On your time.</p><div class="art-time"><span></span>11:00</div>
+        </div>
+        <div class="art-sparkle sparkle-one">✳</div><div class="art-sparkle sparkle-two">✳</div>
+        <div class="art-caption">Thoughtful options,<br>at your own pace.</div>
+      </div>
+    </section>
+
+    <section id="services" class="services-section" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span>A little help goes a long way</p><h2 id="services-title">What can we help with?</h2></div>
+          <p class="section-description">Explore the collection, compare the details<br>and find a time that works for you.</p>
+        </div>
+        <form class="filters" id="filter-form" role="search" aria-label="Filter services">
+          <div class="search-control">
+            <label for="service-search">Find a service</label>
+            <div class="input-with-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7"/></svg><input id="service-search" name="q" type="search" placeholder="Search by service name" autocomplete="off"></div>
+          </div>
+          <div class="category-control">
+            <label for="category-filter">Category</label>
+            <select id="category-filter" name="category"><option value="">All categories</option></select>
+          </div>
+          <div class="time-control">
+            <label for="time-filter">Available time</label>
+            <select id="time-filter" name="time"><option value="">All available times</option></select>
+          </div>
+          <button class="button button-outline" id="clear-filters" type="reset">Clear filters <span aria-hidden="true">↺</span></button>
+        </form>
+        <div class="results-bar"><p id="result-count" role="status" aria-live="polite" aria-atomic="true">Loading services…</p><span class="results-rule"></span><span class="results-note">Good help, thoughtfully chosen</span></div>
+        <div id="service-list" class="service-grid" aria-busy="true"></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <span class="empty-mark" aria-hidden="true">⌕</span>
+          <h3>No matching services yet.</h3>
+          <p>Try a different name, ID or time—or clear your filters to see everything.</p>
+          <button class="button button-dark" id="empty-clear" type="button">Show all services</button>
+        </div>
+        <p id="data-error" class="data-error" role="alert" hidden>Services could not be loaded. Build the local data file using the instructions in README.md.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="brand brand-small" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" rx="12" fill="currentColor"/><path d="M12 20.5 17.5 26 29 14" fill="none" stroke="#f8f6ef" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></svg></span><span>slotwise</span></a><p>A service booking simulation · Synthetic data only</p><a href="#main">Back to top ↑</a></div></footer>
+</body>
+</html>

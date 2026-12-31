@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ef">
+  <title>Demo summary — Slotwise</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="confirmation">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Slotwise home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" rx="12" fill="currentColor"/><path d="M12 20.5 17.5 26 29 14" fill="none" stroke="#f8f6ef" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></svg></span><span>slotwise</span></a>
+    <div class="header-end"><span class="demo-label"><span class="demo-dot"></span>Synthetic demo</span><a class="header-link" href="index.html">← All services</a></div>
+  </header>
+  <main id="main" class="confirmation-main wrap" aria-live="polite">
+    <div id="confirmation-loading" class="loading-panel" role="status">Loading your demo summary…</div>
+    <section id="confirmation-content" class="confirmation-card" aria-labelledby="confirmation-title" hidden>
+      <div class="confirmation-check" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="m13 24 7.5 7.5L35 17" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></svg></div>
+      <p class="eyebrow"><span class="eyebrow-line"></span>A selection to explore</p>
+      <h1 id="confirmation-title">Your demo summary.</h1>
+      <p class="confirmation-lead">You’ve selected a service and time. This is only a simulation—nothing has been booked or saved.</p>
+      <dl class="summary-list"><div><dt>Service</dt><dd id="summary-name"></dd></div><div><dt>Source data name</dt><dd id="summary-source-name"></dd></div><div><dt>Service ID</dt><dd id="summary-id"></dd></div><div><dt>Duration</dt><dd id="summary-duration"></dd></div><div><dt>Price</dt><dd id="summary-price"></dd></div><div><dt>Selected slot</dt><dd id="summary-slot"></dd></div></dl>
+      <div class="confirmation-actions"><a class="button button-teal" href="index.html">Return to services <span aria-hidden="true">→</span></a><p>Synthetic demo · No real booking</p></div>
+    </section>
+    <section id="confirmation-invalid" class="message-panel" role="alert" hidden><span class="panel-icon" aria-hidden="true">!</span><h1>This demo selection isn’t available.</h1><p>Choose an available service and supplied time to see a valid summary. Nothing has been booked.</p><a class="button button-dark" href="index.html">Browse all services</a></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="brand brand-small" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" rx="12" fill="currentColor"/><path d="M12 20.5 17.5 26 29 14" fill="none" stroke="#f8f6ef" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></svg></span><span>slotwise</span></a><p>A service booking simulation · Synthetic data only</p><a href="#main">Back to top ↑</a></div></footer>
+</body>
+</html>

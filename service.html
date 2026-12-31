@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ef">
+  <title>Choose your time — Slotwise</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="service">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Slotwise home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" rx="12" fill="currentColor"/><path d="M12 20.5 17.5 26 29 14" fill="none" stroke="#f8f6ef" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></svg></span><span>slotwise</span></a>
+    <div class="header-end"><span class="demo-label"><span class="demo-dot"></span>Synthetic demo</span><a class="header-link" href="index.html">← All services</a></div>
+  </header>
+  <main id="main" class="detail-main wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">All services</a><span aria-hidden="true">/</span><span aria-current="page">Service details</span></nav>
+    <div id="service-loading" class="loading-panel" role="status">Loading this service…</div>
+    <div id="service-missing" class="message-panel" role="alert" hidden><span class="panel-icon" aria-hidden="true">!</span><h1>We couldn’t find that service.</h1><p>This service ID isn’t in the supplied list. Nothing has been booked.</p><a class="button button-dark" href="index.html">Browse all services</a></div>
+    <div id="service-content" class="detail-layout" hidden>
+      <section class="detail-copy" aria-labelledby="service-name">
+        <p class="eyebrow"><span class="eyebrow-line"></span>Your next good moment</p>
+        <span id="service-detail-icon" class="detail-icon" aria-hidden="true"></span>
+        <p id="service-category" class="category-label detail-category"></p>
+        <h1 id="service-name"></h1>
+        <p id="service-description" class="detail-intro"></p>
+        <p class="source-name detail-source">Source data name: <span id="service-source-name"></span></p>
+        <div class="detail-card">
+          <div class="detail-card-heading"><span class="detail-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3v3m10-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13H4V6a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/><path d="m9 14 2 2 4-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg></span><div><h2>Service details</h2><p>All the useful bits, at a glance.</p></div></div>
+          <dl class="detail-facts"><div><dt>Service ID</dt><dd id="service-id"></dd></div><div><dt>Duration</dt><dd id="service-duration"></dd></div><div><dt>Price</dt><dd id="service-price"></dd></div><div><dt>Available slot</dt><dd id="service-slot"></dd></div></dl>
+        </div>
+        <p class="demo-assurance"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 2.5 17 5v4.6c0 4.2-2.8 6.7-7 8.4-4.2-1.7-7-4.2-7-8.4V5l7-2.5Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m7 9.8 2 2 4-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg> This is a simulation. Your selection won’t be saved.</p>
+      </section>
+      <aside class="booking-card" aria-labelledby="booking-title">
+        <span class="booking-kicker">One easy next step</span>
+        <h2 id="booking-title">Choose your time.</h2>
+        <p>The only time shown is the one supplied for this service.</p>
+        <form id="booking-form" novalidate>
+          <label for="slot-select">Available slot <span class="required-note">Required</span></label>
+          <select id="slot-select" name="slot" aria-required="true" aria-describedby="slot-hint slot-error"><option value="">Select a time</option></select>
+          <p id="slot-hint" class="field-hint">Choose the supplied time to continue.</p>
+          <p id="slot-error" class="field-error" role="alert" aria-live="assertive" hidden>Select the available time before continuing.</p>
+          <button class="button button-teal booking-submit" type="submit">Continue to summary <span aria-hidden="true">→</span></button>
+        </form>
+        <div class="booking-foot"><span aria-hidden="true">✳</span> No account, payment or real reservation.</div>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="brand brand-small" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" rx="12" fill="currentColor"/><path d="M12 20.5 17.5 26 29 14" fill="none" stroke="#f8f6ef" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></svg></span><span>slotwise</span></a><p>A service booking simulation · Synthetic data only</p><a href="#main">Back to top ↑</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,146 @@
+{
+  "SERVICE-0001": {
+    "display_name": "Haircut & Styling",
+    "category": "Personal Care",
+    "description": "A fresh cut and a little styling to help you feel ready for the day.",
+    "icon": "M5 8h14M8 5v3m8-3v3M7 12l-2 8m12-8 2 8M9 12l3 2 3-2m-3 2v3"
+  },
+  "SERVICE-0002": {
+    "display_name": "AC Repair & Maintenance",
+    "category": "Home & Property",
+    "description": "Routine cooling-system care and repair for a more comfortable space.",
+    "icon": "M12 3v18m-7-15 14 12M19 6 5 18m0-7h14m-7-7v14"
+  },
+  "SERVICE-0003": {
+    "display_name": "Car Washing",
+    "category": "Auto & Travel",
+    "description": "A careful exterior wash to freshen up your everyday drive.",
+    "icon": "M4 14l2-6h12l2 6m-16 0h16v6H4zm2 0v-3h12v3M7 17h.01M17 17h.01M7 8l2-3h6l2 3"
+  },
+  "SERVICE-0004": {
+    "display_name": "Plumbing Service",
+    "category": "Home & Property",
+    "description": "Help with everyday pipe, tap and fixture repairs around the home.",
+    "icon": "M8 3v7a4 4 0 0 0 8 0V3m-4 7v11m-4-3h8m-8-4h8"
+  },
+  "SERVICE-0005": {
+    "display_name": "Electrical Repair",
+    "category": "Home & Property",
+    "description": "Troubleshooting and repair for common household electrical issues.",
+    "icon": "m13 2-8 12h6l-1 8 9-13h-6l1-7z"
+  },
+  "SERVICE-0006": {
+    "display_name": "Home Cleaning",
+    "category": "Home & Property",
+    "description": "A thoughtful clean to help your rooms feel calm and refreshed.",
+    "icon": "M4 20h16M6 17l3-9 4 9m-6-3h5m5 3V5h3l2 12m-5-3h4"
+  },
+  "SERVICE-0007": {
+    "display_name": "Laptop Repair",
+    "category": "Tech & Devices",
+    "description": "Practical diagnostics and repair for common laptop problems.",
+    "icon": "M5 5h14v11H5zm-3 14h20l-2 2H4zM9 8h6m-6 3h4"
+  },
+  "SERVICE-0008": {
+    "display_name": "Mobile Repair",
+    "category": "Tech & Devices",
+    "description": "A check-up for common mobile device faults and everyday wear.",
+    "icon": "M8 3h8v18H8zm3 3h2m-3 12h4"
+  },
+  "SERVICE-0009": {
+    "display_name": "Bike Servicing",
+    "category": "Auto & Travel",
+    "description": "A general tune-up to keep your bicycle feeling smooth on the road.",
+    "icon": "M5 17a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm14 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM5 14l4-7h4l3 7m-7-7 5 7H8m5-7h3l3 7"
+  },
+  "SERVICE-0010": {
+    "display_name": "Interior Painting",
+    "category": "Home & Property",
+    "description": "Refresh interior walls with a considered coat of color.",
+    "icon": "m4 17 10-10 4 4L8 21H4zm9-9 4 4m1-8 4 4-2 2-4-4zM4 21h16"
+  },
+  "SERVICE-0011": {
+    "display_name": "Photography",
+    "category": "Creative & Events",
+    "description": "Capture a moment with a relaxed, thoughtful photography session.",
+    "icon": "M3 8h4l2-3h6l2 3h4v11H3zm9 8a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm6-6h.01"
+  },
+  "SERVICE-0012": {
+    "display_name": "Refrigerator Repair",
+    "category": "Home & Property",
+    "description": "Help diagnose common cooling and refrigerator performance issues.",
+    "icon": "M6 3h12v18H6zm0 7h12M9 6v2m0 5v3m6-8v2"
+  },
+  "SERVICE-0013": {
+    "display_name": "Washing Machine Repair",
+    "category": "Home & Property",
+    "description": "Troubleshooting for common washing machine cycles and faults.",
+    "icon": "M5 3h14v18H5zm0 5h14m-7 10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-5-13h.01m3 0h.01"
+  },
+  "SERVICE-0014": {
+    "display_name": "Furniture Repair",
+    "category": "Home & Property",
+    "description": "Careful fixes for loose joints, worn fittings and everyday furniture wear.",
+    "icon": "M5 12V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M4 12h16v5H4zm2 5v3m12-3v3M8 9h8"
+  },
+  "SERVICE-0015": {
+    "display_name": "Pest Control",
+    "category": "Home & Property",
+    "description": "A home inspection and practical help for common pest concerns.",
+    "icon": "M12 8v9m-4-6h8m-9-3L5 6m14 2 2-2m-12 9-3 2m12-2 3 2M8 17a4 4 0 0 0 8 0V9a4 4 0 0 0-8 0z"
+  },
+  "SERVICE-0016": {
+    "display_name": "Water Purifier Service",
+    "category": "Home & Property",
+    "description": "Routine attention for household water purifier upkeep and filters.",
+    "icon": "M12 3S6 10 6 14a6 6 0 0 0 12 0c0-4-6-11-6-11Zm-3 12a3 3 0 0 0 3 3"
+  },
+  "SERVICE-0017": {
+    "display_name": "Garden Maintenance",
+    "category": "Outdoor Care",
+    "description": "Seasonal tidying and care to help outdoor spaces feel inviting.",
+    "icon": "M12 21v-9m0 4c-6 0-8-4-8-9 5 0 8 2 8 7m0-4c0-5 3-8 8-8 0 5-2 9-8 9M5 21h14"
+  },
+  "SERVICE-0018": {
+    "display_name": "Sofa Cleaning",
+    "category": "Home & Property",
+    "description": "A fabric refresh to help your favorite seat feel clean and cared for.",
+    "icon": "M5 12V9a3 3 0 0 1 6 0v3h2V9a3 3 0 0 1 6 0v3m-13 0a3 3 0 0 0-3 3v4h16v-4a3 3 0 0 0-3-3zm1 7v2m10-2v2"
+  },
+  "SERVICE-0019": {
+    "display_name": "CCTV Installation",
+    "category": "Tech & Devices",
+    "description": "Set up a camera system for a clearer view of your space.",
+    "icon": "M4 8h11l4 4-4 4H4zm11 4 5-3v6zm-7 4v4m-2 0h4"
+  },
+  "SERVICE-0020": {
+    "display_name": "Computer Installation",
+    "category": "Tech & Devices",
+    "description": "Get a computer set up and ready for your everyday tasks.",
+    "icon": "M3 4h18v13H3zm6 17h6m-3-4v4m-6-9h5m-5 3h9"
+  },
+  "SERVICE-0021": {
+    "display_name": "Fitness Training",
+    "category": "Personal Care",
+    "description": "A guided training session shaped around movement and practice.",
+    "icon": "M3 10v4m3-6v8m12-8v8m3-6v4M6 12h12m-9-5v10m6-10v10"
+  },
+  "SERVICE-0022": {
+    "display_name": "Beauty & Spa",
+    "category": "Personal Care",
+    "description": "Take a pause with a restorative beauty and spa care session.",
+    "icon": "M12 3c-3 4-6 7-6 11a6 6 0 0 0 12 0c0-4-3-7-6-11Zm-3 11a3 3 0 0 0 3 3m-7-12 2 2m10-2-2 2"
+  },
+  "SERVICE-0023": {
+    "display_name": "Event Decoration",
+    "category": "Creative & Events",
+    "description": "Add thoughtful decorative touches to make a gathering feel special.",
+    "icon": "M12 3v18M4 8h16l-8 6zm2 6v7m12-7v7M4 21h16"
+  },
+  "SERVICE-0024": {
+    "display_name": "Home Appliance Repair",
+    "category": "Home & Property",
+    "description": "Practical troubleshooting for common household appliance issues.",
+    "icon": "M5 4h14v17H5zm0 4h14m-7 2v7m-3-3 3 3 3-3"
+  }
+}

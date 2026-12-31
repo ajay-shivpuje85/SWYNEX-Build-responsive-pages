@@ -1,0 +1,2 @@
+service_id,name,duration_min,price,available_slot
+FIXTURE-0001,Fixture only,0,10,09:00
